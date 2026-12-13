@@ -5,7 +5,10 @@ const squareStyle = {
 
 export default function Square(props) {
   return (
-    <button style={squareStyle}>
+    <button
+      style={squareStyle}
+      onClick={() => props.boardClick(props.rowIndex, props.columnIndex)}
+    >
       {props.value}
     </button>
   );
